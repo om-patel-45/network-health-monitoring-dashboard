@@ -1,0 +1,5 @@
+timestamp,name,host,status,latency_ms,detail
+2026-12-06 11:17:41,Cloudflare DNS,1.1.1.1,ONLINE,58.0,Reachable (ICMP Echo Reply)
+2026-12-06 11:17:41,Google DNS,8.8.8.8,ONLINE,64.0,Reachable (ICMP Echo Reply)
+2026-12-06 11:17:41,Google Search,google.com,ONLINE,96.0,Reachable (ICMP Echo Reply)
+2026-12-06 11:17:43,Local Gateway,192.168.1.1,OFFLINE,,Request timed out (100% loss)
