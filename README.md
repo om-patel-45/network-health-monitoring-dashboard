@@ -73,3 +73,8 @@ python -m unittest test_network_monitor.py
    Validating host inputs prevents malformed flags (such as strings starting with `-`) from being passed to the system `ping` command.
 4. **What are the technical limitations of ICMP monitoring?**  
    Some enterprise firewalls or cloud servers block ICMP Echo Requests (`ping`), causing a host to report `OFFLINE` even when HTTP/HTTPS services on port 80/443 are active.
+
+<img width="959" height="546" alt="Screenshot 2026-12-07 163154" src="https://github.com/user-attachments/assets/be7a5f5c-4070-4f7e-bcfc-39a322556087" />
+<img width="959" height="544" alt="Screenshot 2026-12-07 163241" src="https://github.com/user-attachments/assets/0606d083-b3c3-45d8-bbad-93b1d7aaf7df" />
+
+
